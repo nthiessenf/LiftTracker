@@ -1,0 +1,9 @@
+{
+  "name": "image-size",
+  "version": "2.0.3",
+  "description": "image-size 2.0.3 with a 1.x-compatible entry that still accepts file path strings (required by metro 0.83).",
+  "license": "MIT",
+  "main": "index.js",
+  "type": "commonjs",
+  "private": true
+}

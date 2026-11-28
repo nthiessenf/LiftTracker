@@ -6,6 +6,9 @@ node_modules/
 # Expo
 .expo/
 dist/
+# Keep the vendored image-size 2.0.3 CJS build used by the metro override.
+!vendor/image-size-compat/upstream/dist/
+!vendor/image-size-compat/upstream/dist/**
 web-build/
 expo-env.d.ts
 
